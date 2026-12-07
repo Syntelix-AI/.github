@@ -1,15 +1,34 @@
-## Problema e mudança
+<!--
+Título: `tipo(escopo): descrição no infinitivo`, como o commit principal (GIT.md da organização).
+Log e tabela longa vão em <details>. Sem segredo nem dado real de cliente.
+-->
 
-Explique o comportamento anterior e o resultado desta alteração.
+## Resumo
 
-## Como conferir
+Issue: (ou "sem issue")
 
-Informe o procedimento executado e o resultado observado. Para mudanças de documentação, informe os links ou comandos conferidos.
+O que muda e por quê, em uma ou duas frases.
 
-## Limites e continuidade
+## Mudanças
 
-Registre pendências ou impactos relevantes, quando houver.
+- Comportamento que passa a existir, com o caminho principal.
 
-## Referências
+## Decisões
 
-Ligue a tarefa e as decisões que dão contexto à mudança.
+- Escolha que o revisor poderia questionar, com o motivo. "Nenhuma" se não houver.
+
+## Como revisar
+
+Por onde começar, o que exige atenção e o que é mecânico.
+
+## Verificação
+
+HEAD testado: `sha`. Comandos executados e resultado observado.
+
+## Risco e fronteiras
+
+O que pode quebrar e como reverter. "Não se aplica: motivo".
+
+## Pendências e limites
+
+- O que não foi comprovado ou fica para depois.
